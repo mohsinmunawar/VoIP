@@ -1,0 +1,5 @@
+{
+  "name": "Ozeki VoIP Softphone",
+  "description": "A VoIP softphone application using SIP.js (standard for web-based VoIP) to connect to Asterisk servers, featuring contact management and call controls.",
+  "requestFramePermissions": ["microphone"]
+}
